@@ -1,0 +1,10 @@
+[
+    {
+        "pgm_name": "ZMM_PURCHASE_TEST",
+        "inc_name": "ZINC_MM",
+        "type": "PROG",
+        "name": "MAIN",
+        "code": "CALL TRANSACTION 'ME21'.\nCALL FUNCTION 'BAPI_PO_CREATE'.\nWRITE: 'This is safe line'.\nSUBMIT RM06EV47 AND RETURN.\nCALL FUNCTION 'IDOC_INPUT_PORDCR'.\nPERFORM dummy.\nSUBMIT RM06EABC30 VIA SELECTION-SCREEN.\nSUBMIT RM06ER30 AND RETURN.\nCALL TRANSACTION 'ME59N'.\nCALL FUNCTION 'BAPI_PR_GETDETAIL'.",
+        "findings": null
+    }
+]
